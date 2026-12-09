@@ -1,0 +1,9 @@
+{
+  "path": "checkpoints/best.pth",
+  "sha256": "a093b1b3ef5b042d62c28e67e701c7ea5bd259ea594176423e32a91981d0b648",
+  "bytes": 35312667,
+  "format": "LA_DF_V2_CV_BUNDLE_V1",
+  "neural_models": 15,
+  "lightgbm_models": 15,
+  "training_performed": false
+}

@@ -1,0 +1,12 @@
+{
+  "numpy": "2.4.6",
+  "torch": "2.12.1+cu130",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.7.0",
+  "transformers": "5.24.1",
+  "rdkit": "2026.09.2",
+  "joblib": "1.6.0",
+  "sentencepiece": "0.2.3",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "bundle_neural_models": 15,
+  "bundle_chemical_models": 15,
+  "member_bytes_sha256": "all 30 match original",
+  "bundle_vs_split_raw_max_abs": 0.0,
+  "bundle_vs_split_centered_max_abs": 0.0,
+  "bundle_cached_vs_original_example_max_abs": 0.0,
+  "new_sequence_inference_without_feature_cache": "passed for raw_native and center05; three sequences each",
+  "official_encoder_binary_sha256_matches_published_Rostlab": "passed",
+  "official_four_small_files_independently_downloaded_and_hashed": "passed",
+  "official_encoder_all_five_local_sha256": "passed",
+  "replay_all_five_alphas_and_thresholds_and15_intercepts": "passed within 1e-12",
+  "replay_strict_oof_and_both_evaluations": "passed",
+  "full_training_executed": false,
+  "original_files_changed": false,
+  "genuinely_novel_input_test": {
+    "status": "passed",
+    "sequences": [
+      "YYYY",
+      "YYYYY",
+      "YYYYYYYYY"
+    ],
+    "all_absent_from_NP1360": true,
+    "training_feature_cache_present": false,
+    "split_weight_files_present": false,
+    "only_best_pth_and_official_encoder": true,
+    "biological_external_validation": false
+  }
+}

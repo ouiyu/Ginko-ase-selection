@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "restored_artifacts": 36,
+  "model_weights": 30,
+  "artifact_sha256_checks": "all passed",
+  "isolated_copied_artifacts": true,
+  "symlinks_in_restored_directory": false,
+  "raw_prediction_rows": 3,
+  "center05_prediction_rows": 3,
+  "fresh_encoder_prediction_rows": 3,
+  "cached_vs_original_max_score_change": 0.0,
+  "fresh_vs_cached_max_score_change": 0.0009006524085998224,
+  "strict_oof_recalculation": "passed",
+  "cli_help": "passed",
+  "restore_artifacts_real_zip_checkpoint_extraction": "passed",
+  "restore_artifacts_all36_sha256_verification": "passed",
+  "training_run": false,
+  "full_seven_package_restore": false,
+  "environment": "previous validated Python3.12.3 venv; core versions match requirements.txt; packages not freshly installed"
+}

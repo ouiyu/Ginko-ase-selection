@@ -1,0 +1,364 @@
+[
+  {
+    "path": "checkpoints/best.pth",
+    "sha256": "a093b1b3ef5b042d62c28e67e701c7ea5bd259ea594176423e32a91981d0b648",
+    "kind": "CV_bundle",
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "distribution_status": "actual ZIP supplied separately; public hosting awaits author upload",
+    "source": "30 original frozen CV branch payloads; see WEIGHT_PROVENANCE.json",
+    "download_url": null
+  },
+  {
+    "path": "checkpoints/outer0/sequence/42/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/sequence/W0/42/checkpoint.pt",
+    "sha256": "ea0a7c379b6511ceb1960b083a6d267f52a8e5b33d58cc28600f1327f880fe94",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/sequence/42/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer0/sequence/2025/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/sequence/W0/2025/checkpoint.pt",
+    "sha256": "68c6a56c4d664acf327d3b2dfcf0ebd7e4bf5b22648a27c537e61436c9808ea1",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/sequence/2025/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer0/sequence/2026/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/sequence/W0/2026/checkpoint.pt",
+    "sha256": "d4765d1acacc047a32fefe40f13c94a6ffd4264eff27441d354040250299dba5",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/sequence/2026/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer0/chemical/42/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/chemical/42/np.joblib",
+    "sha256": "8381709f43bf57d5764a2abf34d0d2b61f021dca6e65badaba4a495125bf9fb7",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/chemical/42/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer0/chemical/2025/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/chemical/2025/np.joblib",
+    "sha256": "36355b73b93b39385e977305289f2029c31001d5bd9b48802dbeba86beee9985",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/chemical/2025/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer0/chemical/2026/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer0/outer/chemical/2026/np.joblib",
+    "sha256": "215ccc71f69f04f76a4054c2e8db48a6adef7b7cd2b3052e56fdee18b35dfb9e",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer0/chemical/2026/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer1/sequence/42/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/sequence/W0/42/checkpoint.pt",
+    "sha256": "928485c5c2d8e69ffc0e8427c25150bc6fc8c20e7f84050afd1a3cf83bffdb59",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/sequence/42/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer1/sequence/2025/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/sequence/W0/2025/checkpoint.pt",
+    "sha256": "57e51a83ef870c681423105ecbe1c64f33ca7f6297b57d16b4b3cb8e2014754d",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/sequence/2025/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer1/sequence/2026/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/sequence/W0/2026/checkpoint.pt",
+    "sha256": "753ccfdee0f30c86e130b9f7406529d28d93fb623107ed5c8f925a4104b5f5d7",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/sequence/2026/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer1/chemical/42/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/chemical/42/np.joblib",
+    "sha256": "92fc9f30b000d554c863d8f4b689c4e8e62bceee3057d6a9ef6e8707db54eec1",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/chemical/42/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer1/chemical/2025/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/chemical/2025/np.joblib",
+    "sha256": "3caad1cdc19855347702ac508b60f5393785663c42945444ec6cc7bac50def33",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/chemical/2025/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer1/chemical/2026/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer1/outer/chemical/2026/np.joblib",
+    "sha256": "92f602020b56d65ffb010f5e6af5aee22b52b993f0650ec1481cb1360dc9012a",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer1/chemical/2026/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer2/sequence/42/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/sequence/W0/42/checkpoint.pt",
+    "sha256": "1f4b42f2f689e46bd2d12c5b55cd0dc5e803ab7d883c0acba4ea55a0ba2af26a",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/sequence/42/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer2/sequence/2025/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/sequence/W0/2025/checkpoint.pt",
+    "sha256": "e087ed1c078331e6761dc24dc3b244b889dd5b1bcdd89948ab27c5357d74ea8e",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/sequence/2025/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer2/sequence/2026/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/sequence/W0/2026/checkpoint.pt",
+    "sha256": "14df7ba535782c2c6342828384a7e1f96a0270aab58691592d53e2b13c8b6140",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/sequence/2026/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer2/chemical/42/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/chemical/42/np.joblib",
+    "sha256": "6129b161c6f46b9610c7d0f5e8fddb2cd71c10d495e0cee81fe28d87bc13b5eb",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/chemical/42/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer2/chemical/2025/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/chemical/2025/np.joblib",
+    "sha256": "6858c7af7013198509ece7fbd1fdd043bd5999fe2971c7ef41addb5c075f5803",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/chemical/2025/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer2/chemical/2026/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer2/outer/chemical/2026/np.joblib",
+    "sha256": "e2bee1314c52c58dbe2329e6cd284af34a9783193f2202441d768c9443c83626",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer2/chemical/2026/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer3/sequence/42/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/sequence/W0/42/checkpoint.pt",
+    "sha256": "594bab524f55efc331753631ddf9e0e9c22ea1c5b952d0a6ac83574e280b74c4",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/sequence/42/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer3/sequence/2025/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/sequence/W0/2025/checkpoint.pt",
+    "sha256": "dcd2d5c481bc52f7342ce8659ea00e481e6399d77237b91fb57a332ddf459f34",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/sequence/2025/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer3/sequence/2026/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/sequence/W0/2026/checkpoint.pt",
+    "sha256": "0005e438aec3db363c3d9b0bae616ac24eae4cf70818b028320dde3d3e88bff8",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/sequence/2026/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer3/chemical/42/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/chemical/42/np.joblib",
+    "sha256": "c580b0c57c25d0d0f01ab90c40d77751e9ccaa34858ff57a8078ad7e7d67ff5d",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/chemical/42/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer3/chemical/2025/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/chemical/2025/np.joblib",
+    "sha256": "74db9a77b87056573b5cb98de927a13e95280bd7d0a16f4e6280ac68ebd12317",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/chemical/2025/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer3/chemical/2026/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer3/outer/chemical/2026/np.joblib",
+    "sha256": "7392bce8734caca0f279d9871dcb17d3512806e1ab61037a36f3f8c927cac57f",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer3/chemical/2026/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer4/sequence/42/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/sequence/W0/42/checkpoint.pt",
+    "sha256": "e7e454692a699f6e49dad38e969d3bf061030ee55c65c4f8029926c6dcd1621c",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/sequence/42/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer4/sequence/2025/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/sequence/W0/2025/checkpoint.pt",
+    "sha256": "5a104504c38f6762fcfa355196fc163a9b5093c65e5c3a5a228c698bdc08e518",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/sequence/2025/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer4/sequence/2026/checkpoint.pt",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/sequence/W0/2026/checkpoint.pt",
+    "sha256": "fa05f55957850628de01cfe5f44cde8766020c8b51cb218ddc442af580100579",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/sequence/2026/checkpoint.pt"
+  },
+  {
+    "path": "checkpoints/outer4/chemical/42/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/chemical/42/np.joblib",
+    "sha256": "5a2578e2810711291e69df6113a1c6086cd192a7c5155b255ae4cfe71513352e",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/chemical/42/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer4/chemical/2025/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/chemical/2025/np.joblib",
+    "sha256": "918b665bbca06686e1a29e4e76103475610eabb55499c975c5528259cce8e5d9",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/chemical/2025/np.joblib"
+  },
+  {
+    "path": "checkpoints/outer4/chemical/2026/np.joblib",
+    "archive_path": "03_Final_Model/cv_models/outputs/outer4/outer/chemical/2026/np.joblib",
+    "sha256": "d8230691e302e54b2dc20afe70661a163a0263db7d03488d93b5c814b141849b",
+    "kind": "CV_weight",
+    "download_url": null,
+    "distribution": "LA_DF_V2_Final_Weights.zip",
+    "bundle_path": "checkpoints/best.pth",
+    "bundle_member": "checkpoints/outer4/chemical/2026/np.joblib"
+  },
+  {
+    "path": "features/training_features.npz",
+    "archive_path": "02_Features/aip_length50_retrain_20261207/outputs/features.npz",
+    "sha256": "972f32326c5c79d918978036ae876f465bc1802df6434ed106dea54c21f887d0",
+    "kind": "feature_cache",
+    "download_url": null,
+    "required_for_new_sequence_prediction": false
+  },
+  {
+    "path": "pretrained/prott5_xl/config.json",
+    "archive_path": "08_Environment/pretrained/prott5_xl/config.json",
+    "sha256": "c93cc8c31433fb062cad1825a9c16cde962a2015c8a3b10cfdc5f76a85128db3",
+    "kind": "encoder",
+    "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/config.json",
+    "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+    "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+  },
+  {
+    "path": "pretrained/prott5_xl/pytorch_model.bin",
+    "archive_path": "08_Environment/pretrained/prott5_xl/pytorch_model.bin",
+    "sha256": "7f51ba885541c7dc569d46b796af57cc7a2ba7945107dced4f19d1b5ec091157",
+    "kind": "encoder",
+    "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/pytorch_model.bin",
+    "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+    "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+  },
+  {
+    "path": "pretrained/prott5_xl/special_tokens_map.json",
+    "archive_path": "08_Environment/pretrained/prott5_xl/special_tokens_map.json",
+    "sha256": "a4b8dfd3d9a75b0f6f9ddbcb52b147c7377f08aa9310e182829cda2a55684334",
+    "kind": "encoder",
+    "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/special_tokens_map.json",
+    "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+    "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+  },
+  {
+    "path": "pretrained/prott5_xl/spiece.model",
+    "archive_path": "08_Environment/pretrained/prott5_xl/spiece.model",
+    "sha256": "74da7b4afcde53faa570114b530c726135bdfcdb813dec3abfb27f9d44db7324",
+    "kind": "encoder",
+    "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/spiece.model",
+    "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+    "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+  },
+  {
+    "path": "pretrained/prott5_xl/tokenizer_config.json",
+    "archive_path": "08_Environment/pretrained/prott5_xl/tokenizer_config.json",
+    "sha256": "d3adf2fb21d1242b5c0b72602f02ce5b0c43f767c0f957e3b57a67b2f93bf4f2",
+    "kind": "encoder",
+    "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/tokenizer_config.json",
+    "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+    "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+  }
+]

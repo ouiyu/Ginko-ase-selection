@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "python_sources_parsed": 209,
+  "host_absolute_paths_in_python": 0,
+  "binary_artifacts_in_release": 0,
+  "metric_values_compared": 1404,
+  "metric_tolerance": 1e-10,
+  "metric_comparison_failures": 0,
+  "current_oof_and_membership_assertions": "passed",
+  "training_run": false,
+  "new_clean_environment_install": false,
+  "full_12GB_seven_archive_restore": "not performed in this source-package task"
+}

@@ -1,0 +1,54 @@
+{
+  "repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+  "revision": "94a6abc029ae13029317b140b7424e012bf8dfbf",
+  "model_card": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc",
+  "official_weights_sha256": "7f51ba885541c7dc569d46b796af57cc7a2ba7945107dced4f19d1b5ec091157",
+  "historical_encoder_binary_matches_official": true,
+  "files": [
+    {
+      "path": "pretrained/prott5_xl/config.json",
+      "archive_path": "08_Environment/pretrained/prott5_xl/config.json",
+      "sha256": "c93cc8c31433fb062cad1825a9c16cde962a2015c8a3b10cfdc5f76a85128db3",
+      "kind": "encoder",
+      "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/config.json",
+      "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+    },
+    {
+      "path": "pretrained/prott5_xl/pytorch_model.bin",
+      "archive_path": "08_Environment/pretrained/prott5_xl/pytorch_model.bin",
+      "sha256": "7f51ba885541c7dc569d46b796af57cc7a2ba7945107dced4f19d1b5ec091157",
+      "kind": "encoder",
+      "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/pytorch_model.bin",
+      "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+    },
+    {
+      "path": "pretrained/prott5_xl/special_tokens_map.json",
+      "archive_path": "08_Environment/pretrained/prott5_xl/special_tokens_map.json",
+      "sha256": "a4b8dfd3d9a75b0f6f9ddbcb52b147c7377f08aa9310e182829cda2a55684334",
+      "kind": "encoder",
+      "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/special_tokens_map.json",
+      "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+    },
+    {
+      "path": "pretrained/prott5_xl/spiece.model",
+      "archive_path": "08_Environment/pretrained/prott5_xl/spiece.model",
+      "sha256": "74da7b4afcde53faa570114b530c726135bdfcdb813dec3abfb27f9d44db7324",
+      "kind": "encoder",
+      "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/spiece.model",
+      "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+    },
+    {
+      "path": "pretrained/prott5_xl/tokenizer_config.json",
+      "archive_path": "08_Environment/pretrained/prott5_xl/tokenizer_config.json",
+      "sha256": "d3adf2fb21d1242b5c0b72602f02ce5b0c43f767c0f957e3b57a67b2f93bf4f2",
+      "kind": "encoder",
+      "download_url": "https://huggingface.co/Rostlab/prot_t5_xl_half_uniref50-enc/resolve/94a6abc029ae13029317b140b7424e012bf8dfbf/tokenizer_config.json",
+      "source_repository": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "source_revision": "94a6abc029ae13029317b140b7424e012bf8dfbf"
+    }
+  ]
+}

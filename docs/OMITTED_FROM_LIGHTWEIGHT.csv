@@ -1,0 +1,19 @@
+﻿source,reason
+neuro_mtl_20261202/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+neuro_mtl_plus_20261202/outputs/predictions.csv,large tabular artifact retained in complete archive
+neuro_mtl_plus_20261202/outputs/length_calibration_v1/predictions.csv,large tabular artifact retained in complete archive
+aip_length50_retrain_20261207/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+antioxidant_length_weighted_20261207/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+neuro_mtl_20261202/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+neuro_mtl_plus_20261202/outputs/predictions.csv,large tabular artifact retained in complete archive
+neuro_mtl_plus_20261202/outputs/length_calibration_v1/predictions.csv,large tabular artifact retained in complete archive
+aip_length_matched_retrain_20261207/outputs/verification.json,different server variant; canonical local variant retained; full archive preserves both
+aip_length50_retrain_20261207/archive_manifest.json,different server variant; canonical local variant retained; full archive preserves both
+aip_length50_retrain_20261207/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+aip_length50_retrain_20261207/outputs/verification.json,different server variant; canonical local variant retained; full archive preserves both
+antioxidant_length_weighted_20261207/outputs/oof_predictions.csv,large tabular artifact retained in complete archive
+antioxidant_length_weighted_20261207/outputs/verification.json,different server variant; canonical local variant retained; full archive preserves both
+np_task_ablation_length50_20261207/outputs/verification.json,different server variant; canonical local variant retained; full archive preserves both
+np_nested_optimization_20261207/outputs/verification.json,different server variant; canonical local variant retained; full archive preserves both
+np_length_class_weighted_E5_20261208/local_metric_check.json,different server variant; canonical local variant retained; full archive preserves both
+np_v2_chemical_ablation_20261208/local_metric_check.json,different server variant; canonical local variant retained; full archive preserves both

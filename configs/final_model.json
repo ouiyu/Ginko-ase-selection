@@ -1,0 +1,179 @@
+{
+  "model": "LA-DF V2",
+  "artifact_type": "CV_ensemble_not_full_data_refit",
+  "training_dataset": {
+    "n": 1360,
+    "positive": 726,
+    "negative": 634
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "alpha_chemical": [
+        0.3,
+        0.9,
+        0.7
+      ],
+      "raw_native_threshold": 0.4640173402502825,
+      "centering_intercepts": [
+        -2.138233792585793,
+        -1.0864518530302463,
+        0.6245819938424879
+      ],
+      "sequence_models": {
+        "42": "checkpoints/outer0/sequence/42/checkpoint.pt",
+        "2025": "checkpoints/outer0/sequence/2025/checkpoint.pt",
+        "2026": "checkpoints/outer0/sequence/2026/checkpoint.pt"
+      },
+      "chemical_models": {
+        "42": "checkpoints/outer0/chemical/42/np.joblib",
+        "2025": "checkpoints/outer0/chemical/2025/np.joblib",
+        "2026": "checkpoints/outer0/chemical/2026/np.joblib"
+      }
+    },
+    {
+      "fold": 1,
+      "alpha_chemical": [
+        0.1,
+        0.4,
+        0.3
+      ],
+      "raw_native_threshold": 0.19458197429702864,
+      "centering_intercepts": [
+        -2.7029922150083463,
+        -1.2638755194261329,
+        0.9960122135164191
+      ],
+      "sequence_models": {
+        "42": "checkpoints/outer1/sequence/42/checkpoint.pt",
+        "2025": "checkpoints/outer1/sequence/2025/checkpoint.pt",
+        "2026": "checkpoints/outer1/sequence/2026/checkpoint.pt"
+      },
+      "chemical_models": {
+        "42": "checkpoints/outer1/chemical/42/np.joblib",
+        "2025": "checkpoints/outer1/chemical/2025/np.joblib",
+        "2026": "checkpoints/outer1/chemical/2026/np.joblib"
+      }
+    },
+    {
+      "fold": 2,
+      "alpha_chemical": [
+        0.1,
+        0.9,
+        0.7
+      ],
+      "raw_native_threshold": 0.26736321605701047,
+      "centering_intercepts": [
+        -2.506784931141434,
+        -0.9956959090874871,
+        0.8522168727877522
+      ],
+      "sequence_models": {
+        "42": "checkpoints/outer2/sequence/42/checkpoint.pt",
+        "2025": "checkpoints/outer2/sequence/2025/checkpoint.pt",
+        "2026": "checkpoints/outer2/sequence/2026/checkpoint.pt"
+      },
+      "chemical_models": {
+        "42": "checkpoints/outer2/chemical/42/np.joblib",
+        "2025": "checkpoints/outer2/chemical/2025/np.joblib",
+        "2026": "checkpoints/outer2/chemical/2026/np.joblib"
+      }
+    },
+    {
+      "fold": 3,
+      "alpha_chemical": [
+        0.2,
+        0.4,
+        0.2
+      ],
+      "raw_native_threshold": 0.3060602311209705,
+      "centering_intercepts": [
+        -2.45851376641631,
+        -1.4634152066664021,
+        1.003475854047053
+      ],
+      "sequence_models": {
+        "42": "checkpoints/outer3/sequence/42/checkpoint.pt",
+        "2025": "checkpoints/outer3/sequence/2025/checkpoint.pt",
+        "2026": "checkpoints/outer3/sequence/2026/checkpoint.pt"
+      },
+      "chemical_models": {
+        "42": "checkpoints/outer3/chemical/42/np.joblib",
+        "2025": "checkpoints/outer3/chemical/2025/np.joblib",
+        "2026": "checkpoints/outer3/chemical/2026/np.joblib"
+      }
+    },
+    {
+      "fold": 4,
+      "alpha_chemical": [
+        0.4,
+        0.8,
+        0.9
+      ],
+      "raw_native_threshold": 0.4127382105449634,
+      "centering_intercepts": [
+        -2.1288178749745033,
+        -1.1561858532269307,
+        0.6222922405465274
+      ],
+      "sequence_models": {
+        "42": "checkpoints/outer4/sequence/42/checkpoint.pt",
+        "2025": "checkpoints/outer4/sequence/2025/checkpoint.pt",
+        "2026": "checkpoints/outer4/sequence/2026/checkpoint.pt"
+      },
+      "chemical_models": {
+        "42": "checkpoints/outer4/chemical/42/np.joblib",
+        "2025": "checkpoints/outer4/chemical/2025/np.joblib",
+        "2026": "checkpoints/outer4/chemical/2026/np.joblib"
+      }
+    }
+  ],
+  "feature_cache": "features/training_features.npz",
+  "encoder_files": {
+    "config.json": "pretrained/prott5_xl/config.json",
+    "pytorch_model.bin": "pretrained/prott5_xl/pytorch_model.bin",
+    "special_tokens_map.json": "pretrained/prott5_xl/special_tokens_map.json",
+    "spiece.model": "pretrained/prott5_xl/spiece.model",
+    "tokenizer_config.json": "pretrained/prott5_xl/tokenizer_config.json"
+  },
+  "length_bands": [
+    [
+      2,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      9,
+      15
+    ]
+  ],
+  "seeds": [
+    42,
+    2025,
+    2026
+  ],
+  "chemical_dimensions": 4104,
+  "sequence_dimensions": 1024,
+  "chemistry_order": [
+    "Morgan_count_radius2_bins0_2047",
+    "Morgan_count_radius3_bins0_2047",
+    "MolWt",
+    "MolLogP",
+    "TPSA",
+    "NumHDonors",
+    "NumHAcceptors",
+    "NumRotatableBonds",
+    "FractionCSP3",
+    "FormalCharge"
+  ],
+  "preprocessing": {
+    "sequence": "checkpoint sx_mean / sx_scale fitted on NP training rows",
+    "chemical_LightGBM": "raw count fingerprints and raw descriptors; no log1p and no scaler",
+    "encoder": "T5 encoder bfloat16 eval; amino acids separated by spaces; mean last hidden state excluding EOS"
+  },
+  "decision": "majority of five per-fold decisions; mean fusion score is a ranking summary; no single ensemble cutoff",
+  "calibrated_option": "center05 is the matched730 target adaptation; not automatically a calibrated probability for new candidate distributions"
+}
