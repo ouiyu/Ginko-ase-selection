@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when using LA-DF V2."
+title: "LA-DF V2"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Jiayu
+license: MIT

@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+numpy==2.4.6
+pandas==2.3.3
+torch==2.12.1+cu130
+scikit-learn==1.6.1
+lightgbm==4.7.0
+rdkit==2026.9.2
+transformers==5.24.1
+sentencepiece==0.2.3
+protobuf==7.36.2
+joblib==1.6.0
